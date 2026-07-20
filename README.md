@@ -1,6 +1,6 @@
 ### Hi, I'm Kelebogile 👋
 
-🎓 Studying IT (Diploma) at Richfield College — Databases, SQL, Networking, Systems Analysis
+🎓 Studying IT (Diploma) at Richfield College — Databases, SQL, Programming, Information Systems 
 
 📚 Completing the FNB PreAcademy program
 
